@@ -1,28 +1,28 @@
-title: Sen Li's Homepage
-page-top-title: Sen Li
-top-section-bg-text: Data Science
+title: Lian Zhang's Homepage
+page-top-title: Lian Zhang
+top-section-bg-text: NLP · Agents
 backgrounds:
   - static/assets/background/background_0.jpeg
   - static/assets/background/background_1.jpeg
 background-interval-ms: 7000
 background-overlay: 0.52
-copyright-text: '&copy; Sen Li 2023-2026. All Rights Reserved.'
+copyright-text: '&copy; Lian Zhang 2026. All Rights Reserved.'
 github-link:
-  text: Github
-  href: https://github.com/senli1073
+  text: LinkedIn
+  href: https://www.linkedin.com/in/lian-zhang-1b2bb4380/
 license-link:
-  text: License
-  href: https://github.com/senli1073/senli1073.github.io/blob/main/LICENSE
+  text: Email
+  href: mailto:cz106@illinois.edu
 sections:
   - id: home
     nav: HOME
-    title: Sen Li&ensp;|&ensp;李森
+    title: Lian Zhang
     href: '#page-top' # Default to '#<id>' if not specified
   - id: publications
     nav: PUBLICATIONS
     title: PUBLICATIONS
     icon: bi-file-text-fill
   - id: awards
-    nav: AWARDS
-    title: AWARDS
-    icon: bi-award-fill
+    nav: PROFILE
+    title: PROFILE
+    icon: bi-person-lines-fill

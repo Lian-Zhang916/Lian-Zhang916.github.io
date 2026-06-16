@@ -266,7 +266,7 @@ function typesetMath() {
 }
 
 function loadConfig() {
-    return fetch(content_dir + config_file)
+    return fetch(content_dir + config_file, { cache: 'no-cache' })
         .then(response => response.text())
         .then(text => jsyaml.load(text) || {})
         .catch(error => {
@@ -309,7 +309,7 @@ function getConfiguredSections(yml) {
 }
 
 function loadMarkdownSection(name) {
-    return fetch(content_dir + name + '.md')
+    return fetch(content_dir + name + '.md', { cache: 'no-cache' })
         .then(response => response.text())
         .then(markdown => {
             const target = document.getElementById(name + '-md');

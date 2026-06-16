@@ -1,19 +1,27 @@
 
+[Email](mailto:cz106@illinois.edu) · [LinkedIn](https://www.linkedin.com/in/lian-zhang-1b2bb4380/)
 
-[![senli1073](https://img.shields.io/badge/senli1073-github-blue?logo=github)](https://github.com/senli1073)
+I am a rising sophomore in **Systems Engineering at the University of Illinois Urbana-Champaign**. I work on **LLM-based agents and their evaluation**, with a current focus on scientific reasoning, multimodal evidence use, multi-agent orchestration, and agent memory.
 
-He is an incoming Ph.D. student in the Department of Earth and Planetary Sciences (EPS) at Harvard University.
+I am currently looking for undergraduate research opportunities in NLP and agentic AI labs, especially projects around language agents, agent memory, multimodal reasoning evaluation, and benchmark/evaluation pipelines. I hope to contribute through literature-grounded prototyping, Python implementation, experiment setup, and clear technical writing.
+
+My recent projects ask how language agents can route hard scientific problems across expert models, how multimodal benchmarks depend on different visual evidence paths, and how multi-agent systems can preserve reliable state when claims conflict.
+
+Beyond my current projects, I am especially interested in **self-evolving agents** and **agentic reinforcement learning**. I am currently studying how feedback, on-policy distillation, and post-training update mechanisms can help agents improve from their own interaction traces.
+
+#### Education
+
+**University of Illinois Urbana-Champaign**<br>
+B.S. Systems Engineering, rising sophomore
+
+#### Research Interests
+
+- LLM-based agents and multi-agent systems
+- Self-evolving agents and agentic reinforcement learning
+- Feedback learning, on-policy distillation, and post-training improvement
+- Evaluation for multimodal reasoning, agent memory, and long-horizon behavior
 
 #### Contact
 
-Email: senli[at]fas.harvard.edu
-
-#### Education
-M.E. in Computer Science and Technology,
-China University of Mining and Technology, 2022–2025
-
-B.E. in Data Science and Big Data Technology,
-China University of Mining and Technology, 2018–2022
-
-#### Research Interests
-Machine Learning for Seismology; Foundation Model; Observational Seismology; Microseismic Monitoring
+- Email: [cz106@illinois.edu](mailto:cz106@illinois.edu)
+- LinkedIn: [linkedin.com/in/lian-zhang-1b2bb4380](https://www.linkedin.com/in/lian-zhang-1b2bb4380/)

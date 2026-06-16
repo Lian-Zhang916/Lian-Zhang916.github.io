@@ -1,13 +1,15 @@
 
-- Outstanding Graduate Award (CUMT), 2025.
+#### Snapshot
 
-- National Scholarship for Graduate Students (Ministry of Education, China), 2024.
+- **Name:** Lian Zhang
+- **Education:** B.S. Systems Engineering, University of Illinois Urbana-Champaign
+- **Stage:** Rising sophomore
+- **GPA:** 4.0 / 4.0
+- **Primary area:** NLP, LLM-based agents, and evaluation
+- **Current interests:** self-evolving agents, agentic reinforcement learning, and agent memory
+- **Core skill:** Python
 
-- First-Prize Graduate Academic Scholarship (CUMT), 2023 & 2024.
+#### Research Profile
 
-- Outstanding Undergraduate Thesis Award (Jiangsu Provincial Dept. of Education, China), 2022.
-
-- First-Prize Corporate Scholarship (CUMT), 2020.
-
-- First-Prize Undergraduate Academic Scholarship (CUMT), 2019.
-
+- My recent work connects three themes: scientific reasoning orchestration, multimodal evidence-path evaluation, and conflict-aware memory for multi-agent systems.
+- Beyond these projects, I am developing an interest in self-evolving agents and agentic reinforcement learning, especially feedback learning, on-policy distillation, and post-training mechanisms for agent improvement.
