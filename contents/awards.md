@@ -1,4 +1,13 @@
 
+#### Research Experience
+
+**Research Assistant, ULab**<br>
+University of Illinois Urbana-Champaign<br>
+Research on multimodal reasoning evaluation and visual-evidence pathways, including the Vision-Stripping Test.
+
+**Research Assistant, Shanghai AI Laboratory**<br>
+Research on multimodal scientific reasoning, expert-model orchestration, and conflict-aware memory for multi-agent systems, contributing to SciOrch and LatticeMind.
+
 #### Snapshot
 
 - **Name:** Lian Zhang
