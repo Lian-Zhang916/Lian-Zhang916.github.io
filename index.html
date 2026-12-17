@@ -4,24 +4,23 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Lian Zhang // AI Agents &amp; Systems Research</title>
-  <meta name="description" content="Lian Zhang, Systems Engineering undergraduate at UIUC, doing research on AI agents: agent memory, multi-agent systems, and coding agents." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@700;800&family=Montserrat:ital,wght@0,800;0,900;1,900&family=Space+Grotesk:wght@600;700&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=5" />
 </head>
 <body data-scene="s2">
-  <!-- Kinetic background canvas -->
+  <!-- 60fps Persona 5 Kinetic Canvas -->
   <canvas id="p5Canvas" aria-hidden="true"></canvas>
 
   <!-- Diagonal Eye Cut-In Flash Banner -->
   <div id="eyeCutInBanner" class="eye-cutin-banner" aria-hidden="true">
     <canvas id="eyeCutInCanvas" class="eye-cutin-canvas"></canvas>
     <div class="eye-speed-lines"></div>
-    <span class="eye-cutin-word">LET'S GO!!</span>
+    <span class="eye-cutin-word">SHOWTIME!!</span>
   </div>
 
   <!-- Intro Dual-Curtain Wipe -->
@@ -107,6 +106,33 @@
     </div>
   </nav>
 
+  <!-- State A: Integrated Persona 5 Graphic Poster Identity Lockup (No Resume Boxes) -->
+  <div id="heroPosterMark" class="hero-poster-mark" aria-label="Lian Zhang identity graphic">
+    <span class="poster-axis-rule" aria-hidden="true"></span>
+    <div class="poster-eyebrow-bars" aria-hidden="true">
+      <span class="poster-bar bar-red"></span>
+      <span class="poster-bar bar-gold"></span>
+      <span class="poster-star">★</span>
+      <span class="poster-code-stamp">// 09.16</span>
+    </div>
+    <div class="poster-name-stack">
+      <div class="poster-name-row">
+        <span class="poster-ransom-tile">L</span>
+        <span class="poster-name-word">IAN</span>
+      </div>
+      <div class="poster-name-row is-indented">
+        <span class="poster-name-word is-accent">ZHANG</span>
+      </div>
+    </div>
+    <div class="poster-tagline-ribbon">
+      <span class="poster-tagline-star">★</span>
+      <span>AI AGENTS · UIUC</span>
+    </div>
+    <div class="poster-kinetic-slashes" aria-hidden="true">
+      <span></span><span></span><span></span><span></span>
+    </div>
+  </div>
+
   <!-- State B: Left Quick-Nav Rail -->
   <aside id="quickNavRail" class="quick-nav-rail" aria-hidden="true" aria-label="Quick section switcher">
     <button id="quickBackBtn" type="button" class="quick-back-btn">
@@ -135,6 +161,6 @@
     <div id="subMenuBody" class="submenu-body"></div>
   </section>
 
-  <script src="app.js"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>

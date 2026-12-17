@@ -1,5 +1,5 @@
 /* ==========================================================================
-   CONNECTED 3-SCENE CAROUSEL REEL + ENGLISH PORTFOLIO UI
+   PERSONA 5 CONNECTED 3-SCENE CAROUSEL REEL + ENGLISH PORTFOLIO UI
    Scene 01 (s1): Coil · Scene 02 (s2): Silhouette · Scene 03 (s3): Invert
    ========================================================================== */
 
@@ -168,16 +168,16 @@ body.submenu-open .p5-calendar-hud {
 
 .ransom-tile {
   font-family: var(--font-display);
-  font-size: 36px;
+  font-size: clamp(32px, 2.4vw, 48px);
   line-height: 0.9;
-  padding: 4px 9px;
+  padding: clamp(4px, 0.35vw, 7px) clamp(9px, 0.65vw, 14px);
   border: 3px solid var(--p5-white);
   box-shadow: 4px 4px 0 var(--p5-black);
 }
 
 .tile-black { background: var(--p5-black); color: var(--p5-white); transform: rotate(-7deg); }
 .tile-white { background: var(--p5-white); color: var(--p5-black); border-color: var(--p5-black); transform: rotate(5deg); }
-.cal-slash { font-family: var(--font-display); font-size: 32px; color: var(--p5-black); -webkit-text-stroke: 2px var(--p5-white); transform: rotate(8deg); }
+.cal-slash { font-family: var(--font-display); font-size: clamp(28px, 2.2vw, 42px); color: var(--p5-black); -webkit-text-stroke: 2px var(--p5-white); transform: rotate(8deg); }
 
 .cal-meta-row {
   display: flex;
@@ -187,24 +187,24 @@ body.submenu-open .p5-calendar-hud {
 
 .weekday-ribbon {
   font-family: var(--font-display);
-  font-size: 14px;
+  font-size: clamp(13px, 1vw, 18px);
   letter-spacing: 0.06em;
   background: var(--p5-black);
   color: var(--p5-yellow);
   border: 2px solid var(--p5-white);
-  padding: 2px 9px;
+  padding: 2px 10px;
   transform: skewX(-14deg);
 }
 
 .p5-sfx-btn {
   font-family: var(--font-mono);
-  font-size: 10.5px;
+  font-size: clamp(10px, 0.78vw, 13px);
   font-weight: 800;
   color: var(--p5-black);
   background: var(--p5-white);
   border: 2px solid var(--p5-black);
   box-shadow: 3px 3px 0 var(--p5-black);
-  padding: 3px 8px;
+  padding: 3px 9px;
   cursor: pointer;
   transform: skewX(-12deg);
 }
@@ -238,12 +238,12 @@ body.submenu-open .reel-dock {
 
 .auto-reel-btn {
   font-family: var(--font-mono);
-  font-size: 10.5px;
+  font-size: clamp(10px, 0.78vw, 13px);
   font-weight: 800;
   color: var(--p5-white);
   background: var(--p5-red);
   border: 2px solid var(--p5-white);
-  padding: 4px 9px;
+  padding: 4px 10px;
   cursor: pointer;
   transform: skewX(-12deg);
 }
@@ -287,12 +287,12 @@ body.submenu-open .reel-dock {
   align-items: center;
   gap: 5px;
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: clamp(10.5px, 0.8vw, 13.5px);
   font-weight: 800;
   color: rgba(255, 255, 255, 0.75);
   background: transparent;
   border: 1.5px solid transparent;
-  padding: 3px 8px;
+  padding: 3px 9px;
   cursor: pointer;
   transform: skewX(-10deg);
   transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
@@ -301,7 +301,7 @@ body.submenu-open .reel-dock {
 .reel-node .node-idx {
   color: var(--p5-yellow);
   font-family: var(--font-display);
-  font-size: 13px;
+  font-size: clamp(12px, 0.95vw, 16px);
 }
 
 .reel-node:hover {
@@ -329,7 +329,7 @@ body.submenu-open .reel-dock {
   gap: 8px;
   background: var(--p5-black);
   border: 3px solid var(--p5-white);
-  padding: 5px 13px;
+  padding: clamp(5px, 0.4vw, 8px) clamp(12px, 0.95vw, 18px);
   transform: rotate(3deg) skewX(-10deg);
   box-shadow: 5px 5px 0 var(--p5-black);
   transition: opacity 0.2s ease;
@@ -340,8 +340,8 @@ body.submenu-open .p5-corner-emblem {
   pointer-events: none;
 }
 
-.emblem-star { color: var(--p5-yellow); font-size: 15px; }
-.emblem-text { font-family: var(--font-display); font-size: 14px; letter-spacing: 0.08em; }
+.emblem-star { color: var(--p5-yellow); font-size: clamp(14px, 1.1vw, 19px); }
+.emblem-text { font-family: var(--font-display); font-size: clamp(13.5px, 1.05vw, 19px); letter-spacing: 0.08em; }
 
 /* ==========================================================================
    3. Dual-Slot Cross-Gliding Character Stage
@@ -361,29 +361,29 @@ body.submenu-open .p5-corner-emblem {
 body[data-scene="s1"] .character-stage {
   top: 0;
   left: 0;
-  width: min(47vw, 640px);
-  height: min(88vh, 750px);
+  width: min(39vw, 900px);
+  height: min(89vh, 1200px);
 }
 
 body[data-scene="s2"] .character-stage {
-  top: calc(100vh - min(89vh, 760px));
-  left: calc(100vw - min(44vw, 595px) - 1.2vw);
-  width: min(44vw, 595px);
-  height: min(89vh, 760px);
+  top: calc(100vh - min(90vh, 1220px));
+  left: calc(100vw - min(40.5vw, 940px) - 0.6vw);
+  width: min(40.5vw, 940px);
+  height: min(90vh, 1220px);
 }
 
 body[data-scene="s3"] .character-stage {
   top: 0;
-  left: 3vw;
-  width: min(42vw, 575px);
-  height: min(88vh, 750px);
+  left: 1.2vw;
+  width: min(38vw, 880px);
+  height: min(89vh, 1200px);
 }
 
 body.submenu-open .character-stage {
-  top: calc(100vh - min(86vh, 730px));
-  left: calc(100vw - min(38vw, 515px));
-  width: min(38vw, 515px);
-  height: min(86vh, 730px);
+  top: calc(100vh - min(86vh, 960px));
+  left: calc(100vw - min(38vw, 760px));
+  width: min(38vw, 760px);
+  height: min(86vh, 960px);
 }
 
 body.submenu-open[data-scene="s1"] .character-stage,
@@ -439,31 +439,35 @@ body[data-scene="s2"] .character-canvas {
 }
 
 /* ==========================================================================
-   4. State A: Magnetic Menu Stage
+   4. State A: Magnetic Enriched Menu Stage + 3rd Column Dossier HUD
    ========================================================================== */
 
 .main-menu-stage {
   position: fixed;
-  top: 54%;
+  top: 55%;
   transform: translateY(-50%);
   z-index: 30;
-  padding: 20px 36px;
+  padding: 20px 28px;
   transition:
+    top 0.56s cubic-bezier(0.16, 1, 0.3, 1),
     left 0.56s cubic-bezier(0.16, 1, 0.3, 1),
     opacity 0.22s ease,
     transform 0.36s cubic-bezier(0.18, 1.2, 0.3, 1);
 }
 
 body[data-scene="s1"] .main-menu-stage {
-  left: clamp(590px, 46vw, 680px);
+  top: 51%;
+  left: clamp(490px, 36.8vw, 910px);
 }
 
 body[data-scene="s2"] .main-menu-stage {
-  left: clamp(320px, 26vw, 395px);
+  top: 56%;
+  left: clamp(360px, 29vw, 735px);
 }
 
 body[data-scene="s3"] .main-menu-stage {
-  left: clamp(565px, 45vw, 650px);
+  top: 51%;
+  left: clamp(480px, 36.4vw, 895px);
 }
 
 body.submenu-open .main-menu-stage {
@@ -503,26 +507,81 @@ body.submenu-open .main-menu-stage {
   padding: 0;
   display: flex;
   flex-direction: column;
-  gap: clamp(4px, 0.75vh, 10px);
+  gap: clamp(7px, 1.05vh, 15px);
 }
 
 .p5-menu-btn {
   position: relative;
   border: none;
   background: transparent;
-  padding: 4px 18px;
+  padding: clamp(5px, 0.65vh, 10px) clamp(16px, 1.35vw, 24px);
   cursor: pointer;
   display: inline-flex;
   align-items: center;
-  gap: 3px;
+  gap: clamp(7px, 0.65vw, 12px);
   transform: translate(calc(var(--off-x, 0px) + var(--mag-x, 0px)), var(--mag-y, 0px)) rotate(var(--tilt, -6deg));
   transition: transform 0.36s cubic-bezier(0.18, 1.32, 0.32, 1) calc(var(--i, 0) * 26ms);
 }
 
+.blade-plate {
+  position: absolute;
+  inset: 1px 0;
+  z-index: 0;
+  background: rgba(8, 8, 10, 0.9);
+  border: 2.5px solid rgba(255, 255, 255, 0.86);
+  box-shadow: 5px 5px 0 var(--p5-black);
+  clip-path: polygon(2% 6%, 99% 0, 97% 94%, 0 100%);
+  transition: opacity 0.14s ease, transform 0.18s ease;
+}
+
+.blade-plate::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 7px;
+  background: var(--p5-red-bright);
+}
+
+.p5-menu-btn.is-active .blade-plate,
+.p5-menu-btn:hover .blade-plate {
+  opacity: 0;
+}
+
 .p5-menu-btn:hover,
 .p5-menu-btn.is-active {
-  transform: translate(calc(var(--off-x, 0px) + 20px + var(--mag-x, 0px)), var(--mag-y, 0px)) rotate(var(--tilt, -6deg)) scale(1.11);
+  transform: translate(calc(var(--off-x, 0px) + 20px + var(--mag-x, 0px)), var(--mag-y, 0px)) rotate(var(--tilt, -6deg)) scale(1.07);
   transition-delay: 0ms;
+}
+
+.blade-idx {
+  position: relative;
+  z-index: 2;
+  font-family: var(--font-display);
+  font-size: clamp(13px, 1.08vw, 20px);
+  line-height: 1;
+  color: var(--p5-yellow);
+  background: rgba(217, 0, 18, 0.9);
+  border: 2px solid var(--p5-white);
+  padding: 3px 6px;
+  transform: translateY(-7px) rotate(-7deg) skewX(-10deg);
+  transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease, transform 0.18s ease;
+}
+
+.p5-menu-btn.is-active .blade-idx,
+.p5-menu-btn:hover .blade-idx {
+  background: var(--p5-yellow);
+  color: var(--p5-black);
+  border-color: var(--p5-black);
+}
+
+.blade-word {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
 }
 
 .ransom-first {
@@ -530,9 +589,9 @@ body.submenu-open .main-menu-stage {
   align-items: center;
   justify-content: center;
   font-family: var(--font-display);
-  font-size: clamp(32px, 3.3vw, 50px);
-  line-height: 0.92;
-  padding: 4px 10px;
+  font-size: clamp(32px, 3.15vw, 62px);
+  line-height: 0.9;
+  padding: 4px 9px;
   background: var(--p5-black);
   color: var(--p5-white);
   border: 3px solid var(--p5-white);
@@ -551,32 +610,237 @@ body.submenu-open .main-menu-stage {
 .ransom-rest {
   font-family: var(--font-display);
   font-style: italic;
-  font-size: clamp(34px, 3.6vw, 54px);
-  line-height: 0.92;
+  font-size: clamp(34px, 3.4vw, 66px);
+  line-height: 0.9;
   letter-spacing: 0.01em;
   color: var(--p5-white);
   -webkit-text-stroke: 3px var(--p5-black);
   paint-order: stroke fill;
-  text-shadow: 5px 5px 0 var(--p5-black);
+  text-shadow: 4px 4px 0 var(--p5-black);
+}
+
+.blade-tag {
+  position: relative;
+  z-index: 2;
+  margin-left: 2px;
+  font-family: var(--font-mono);
+  font-size: clamp(9px, 0.72vw, 12.5px);
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  color: var(--p5-white);
+  background: rgba(217, 0, 18, 0.95);
+  border: 2px solid var(--p5-white);
+  padding: 2px 7px;
+  white-space: nowrap;
+  transform: translateY(6px) rotate(3.5deg) skewX(-12deg);
+  transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease, transform 0.18s ease;
+}
+
+.p5-menu-btn.is-active .blade-tag,
+.p5-menu-btn:hover .blade-tag {
+  background: var(--p5-yellow);
+  color: var(--p5-black);
+  border-color: var(--p5-black);
 }
 
 .main-sub-ribbon {
-  margin-top: 18px;
-  margin-left: 16px;
+  margin-top: clamp(14px, 1.8vh, 22px);
+  margin-left: 14px;
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 6px 15px;
+  padding: clamp(5px, 0.5vw, 8px) clamp(14px, 1.1vw, 20px);
   background: var(--p5-black);
   border: 3px solid var(--p5-white);
   box-shadow: 6px 6px 0 var(--p5-black);
   transform: rotate(-2deg) skewX(-14deg);
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: clamp(11px, 0.85vw, 14px);
   font-weight: 800;
 }
 
 .sub-star { color: var(--p5-yellow); }
+
+/* Integrated Borderless Persona 5 Poster Identity Lockup (No Resume Cards) */
+.hero-poster-mark {
+  position: fixed;
+  top: 34%;
+  width: clamp(240px, 21vw, 400px);
+  z-index: 26;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(8px, 1.1vh, 14px);
+  transform: translateY(-50%) rotate(-10deg);
+  transition:
+    top 0.58s cubic-bezier(0.16, 1, 0.3, 1),
+    left 0.58s cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 0.24s ease,
+    transform 0.36s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+body[data-scene="s2"] .hero-poster-mark {
+  top: 34%;
+  left: 3.8vw;
+  transform: translateY(-50%) rotate(-10deg);
+}
+
+body[data-scene="s1"] .hero-poster-mark,
+body[data-scene="s3"] .hero-poster-mark {
+  top: 73%;
+  left: calc(100vw - clamp(240px, 21vw, 400px) - 3.6vw);
+  transform: translateY(-50%) rotate(-7deg);
+}
+
+body.submenu-open .hero-poster-mark {
+  opacity: 0;
+  transform: translateY(-50%) rotate(-10deg) scale(0.88);
+}
+
+.poster-axis-rule {
+  position: absolute;
+  left: -14px;
+  top: 6px;
+  width: 4px;
+  height: clamp(135px, 16vh, 210px);
+  background: linear-gradient(to bottom, var(--p5-red-bright) 0%, var(--p5-yellow) 62%, transparent 100%);
+  transform: rotate(-11deg);
+  box-shadow: 2px 0 0 var(--p5-black);
+}
+
+.poster-eyebrow-bars {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.poster-bar {
+  display: inline-block;
+  height: 7px;
+  transform: skewX(-24deg);
+  border: 2px solid var(--p5-black);
+}
+
+.poster-bar.bar-red {
+  width: clamp(54px, 4.5vw, 88px);
+  background: var(--p5-red-bright);
+  box-shadow: 3px 3px 0 var(--p5-black);
+}
+
+.poster-bar.bar-gold {
+  width: clamp(26px, 2.2vw, 44px);
+  background: var(--p5-yellow);
+  box-shadow: 3px 3px 0 var(--p5-black);
+}
+
+.poster-star {
+  font-size: clamp(18px, 1.5vw, 28px);
+  color: var(--p5-white);
+  -webkit-text-stroke: 1.5px var(--p5-black);
+  text-shadow: 3px 3px 0 var(--p5-red);
+}
+
+.poster-code-stamp {
+  font-family: var(--font-mono);
+  font-size: clamp(10px, 0.78vw, 13px);
+  font-weight: 800;
+  color: var(--p5-yellow);
+  letter-spacing: 0.08em;
+  opacity: 0.92;
+  text-shadow: 2px 2px 0 var(--p5-black);
+}
+
+.poster-name-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.poster-name-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.poster-name-row.is-indented {
+  margin-left: 0;
+  transform: translate(clamp(28px, 2.6vw, 52px), -5px) rotate(3deg);
+}
+
+.poster-ransom-tile {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: clamp(46px, 4.4vw, 84px);
+  line-height: 0.88;
+  padding: 2px 13px;
+  background: var(--p5-red);
+  color: var(--p5-white);
+  border: 4px solid var(--p5-white);
+  box-shadow: 6px 6px 0 var(--p5-black);
+  transform: rotate(-12deg);
+}
+
+.poster-name-word {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: clamp(50px, 4.8vw, 92px);
+  line-height: 0.88;
+  letter-spacing: 0.02em;
+  color: var(--p5-white);
+  -webkit-text-stroke: 3.5px var(--p5-black);
+  paint-order: stroke fill;
+  text-shadow: 6px 6px 0 var(--p5-black), 10px 10px 0 var(--p5-red);
+}
+
+.poster-name-word.is-accent {
+  color: var(--p5-yellow);
+  text-shadow: 6px 6px 0 var(--p5-black), 10px 10px 0 var(--p5-white);
+}
+
+.poster-tagline-ribbon {
+  align-self: flex-start;
+  margin-left: clamp(22px, 2vw, 40px);
+  margin-top: 4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: var(--p5-black);
+  color: var(--p5-white);
+  border: 2.5px solid var(--p5-white);
+  box-shadow: 5px 5px 0 var(--p5-red);
+  padding: 4px 13px;
+  transform: rotate(5deg) skewX(-12deg);
+  font-family: var(--font-mono);
+  font-size: clamp(10.5px, 0.85vw, 14px);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.poster-tagline-star {
+  color: var(--p5-yellow);
+}
+
+.poster-kinetic-slashes {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-left: 14px;
+  margin-top: 2px;
+}
+
+.poster-kinetic-slashes span {
+  display: inline-block;
+  height: 6px;
+  transform: skewX(-28deg);
+  border: 1.5px solid var(--p5-black);
+}
+
+.poster-kinetic-slashes span:nth-child(1) { width: 42px; background: var(--p5-white); }
+.poster-kinetic-slashes span:nth-child(2) { width: 28px; background: var(--p5-red-bright); }
+.poster-kinetic-slashes span:nth-child(3) { width: 18px; background: var(--p5-yellow); }
+.poster-kinetic-slashes span:nth-child(4) { width: 10px; background: var(--p5-white); }
 
 /* ==========================================================================
    5. State B: Quick-Nav Rail & Center Jagged Sub-Menu Stage
@@ -654,7 +918,7 @@ body.submenu-open .quick-nav-rail {
 .submenu-stage {
   position: fixed;
   left: 210px;
-  width: min(615px, calc(100vw - 745px));
+  width: min(760px, calc(100vw - 745px));
   top: 24px;
   bottom: 24px;
   z-index: 38;
@@ -861,7 +1125,8 @@ body.submenu-open .submenu-stage {
 .calling-card-link { display: flex; align-items: center; justify-content: space-between; padding: 14px 18px; text-decoration: none; background: var(--p5-black); color: var(--p5-white); border: 3.5px solid var(--p5-white); box-shadow: 6px 6px 0 var(--p5-black); font-family: var(--font-display); font-size: 20px; transform: skewX(-10deg) rotate(-1.5deg); }
 .calling-card-link:hover { background: var(--p5-yellow); color: var(--p5-black); border-color: var(--p5-black); }
 
-@media (max-width: 1100px) {
+@media (max-width: 1120px) {
+  .hero-poster-mark, .blade-tag { display: none; }
   body[data-scene] .main-menu-stage { left: 38vw; }
   .submenu-stage { left: 205px; width: calc(100vw - 225px); }
   body.submenu-open .character-stage { opacity: 0.22; }

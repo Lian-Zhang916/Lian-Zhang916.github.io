@@ -244,6 +244,15 @@ const P5_SITE_DATA = {
   ],
 };
 
+const BLADE_TAGS = {
+  profile: "UIUC · B.S.",
+  research: "08 WORKS",
+  projects: "02 BUILDS",
+  publications: "02 EMNLP",
+  skills: "04 STACKS",
+  contact: "DIRECT",
+};
+
 const SCENES = [
   {
     id: "s1",
@@ -253,12 +262,12 @@ const SCENES = [
     eyeRange: [0.13, 0.25],
     flipEye: false,
     curve: [
-      { id: "profile", label: "PROFILE", sub: "01 // SYSTEMS ENGINEERING @ UIUC", tilt: -10, offX: 30 },
-      { id: "research", label: "RESEARCH", sub: "02 // SHANGHAI AI LAB · UIUC · CMU", tilt: -6, offX: 8 },
-      { id: "projects", label: "PROJECTS", sub: "03 // AGENT TEAMS & WEBSHOP RL", tilt: -8, offX: -10 },
-      { id: "publications", label: "PUBLICATIONS", sub: "04 // EMNLP 2026 PAPERS", tilt: -4, offX: -16 },
-      { id: "skills", label: "SKILLS", sub: "05 // AGENT SYSTEMS · MEMORY · RL", tilt: -7, offX: 2 },
-      { id: "contact", label: "CONTACT", sub: "06 // EMAIL & LINKEDIN", tilt: 4, offX: 24 },
+      { id: "profile", label: "PROFILE", sub: "01 // SYSTEMS ENGINEERING @ UIUC", tilt: -12, offX: 52 },
+      { id: "research", label: "RESEARCH", sub: "02 // SHANGHAI AI LAB · UIUC · CMU", tilt: -5, offX: 20 },
+      { id: "projects", label: "PROJECTS", sub: "03 // AGENT TEAMS & WEBSHOP RL", tilt: -10, offX: -8 },
+      { id: "publications", label: "PUBLICATIONS", sub: "04 // EMNLP 2026 PAPERS", tilt: -3, offX: -28 },
+      { id: "skills", label: "SKILLS", sub: "05 // AGENT SYSTEMS · MEMORY · RL", tilt: -8, offX: -4 },
+      { id: "contact", label: "CONTACT", sub: "06 // EMAIL & LINKEDIN", tilt: 4, offX: 32 },
     ],
   },
   {
@@ -269,12 +278,12 @@ const SCENES = [
     eyeRange: [0.38, 0.51],
     flipEye: false,
     curve: [
-      { id: "profile", label: "PROFILE", sub: "01 // SYSTEMS ENGINEERING @ UIUC", tilt: -11, offX: 34 },
-      { id: "research", label: "RESEARCH", sub: "02 // SHANGHAI AI LAB · UIUC · CMU", tilt: -8, offX: 18 },
-      { id: "projects", label: "PROJECTS", sub: "03 // AGENT TEAMS & WEBSHOP RL", tilt: -6, offX: 4 },
-      { id: "publications", label: "PUBLICATIONS", sub: "04 // EMNLP 2026 PAPERS", tilt: -5, offX: -10 },
-      { id: "skills", label: "SKILLS", sub: "05 // AGENT SYSTEMS · MEMORY · RL", tilt: -3, offX: -18 },
-      { id: "contact", label: "CONTACT", sub: "06 // EMAIL & LINKEDIN", tilt: 2, offX: -10 },
+      { id: "profile", label: "PROFILE", sub: "01 // SYSTEMS ENGINEERING @ UIUC", tilt: -13, offX: 62 },
+      { id: "research", label: "RESEARCH", sub: "02 // SHANGHAI AI LAB · UIUC · CMU", tilt: -7, offX: 36 },
+      { id: "projects", label: "PROJECTS", sub: "03 // AGENT TEAMS & WEBSHOP RL", tilt: -10, offX: 10 },
+      { id: "publications", label: "PUBLICATIONS", sub: "04 // EMNLP 2026 PAPERS", tilt: -4, offX: -16 },
+      { id: "skills", label: "SKILLS", sub: "05 // AGENT SYSTEMS · MEMORY · RL", tilt: -8, offX: -36 },
+      { id: "contact", label: "CONTACT", sub: "06 // EMAIL & LINKEDIN", tilt: 3, offX: -14 },
     ],
   },
   {
@@ -285,12 +294,12 @@ const SCENES = [
     eyeRange: [0.51, 0.65],
     flipEye: true,
     curve: [
-      { id: "profile", label: "PROFILE", sub: "01 // SYSTEMS ENGINEERING @ UIUC", tilt: -11, offX: 24 },
-      { id: "research", label: "RESEARCH", sub: "02 // SHANGHAI AI LAB · UIUC · CMU", tilt: -7, offX: 0 },
-      { id: "projects", label: "PROJECTS", sub: "03 // AGENT TEAMS & WEBSHOP RL", tilt: -9, offX: 16 },
-      { id: "publications", label: "PUBLICATIONS", sub: "04 // EMNLP 2026 PAPERS", tilt: -4, offX: -14 },
-      { id: "skills", label: "SKILLS", sub: "05 // AGENT SYSTEMS · MEMORY · RL", tilt: -7, offX: 8 },
-      { id: "contact", label: "CONTACT", sub: "06 // EMAIL & LINKEDIN", tilt: 4, offX: 18 },
+      { id: "profile", label: "PROFILE", sub: "01 // SYSTEMS ENGINEERING @ UIUC", tilt: -12, offX: 44 },
+      { id: "research", label: "RESEARCH", sub: "02 // SHANGHAI AI LAB · UIUC · CMU", tilt: -6, offX: 12 },
+      { id: "projects", label: "PROJECTS", sub: "03 // AGENT TEAMS & WEBSHOP RL", tilt: -11, offX: 28 },
+      { id: "publications", label: "PUBLICATIONS", sub: "04 // EMNLP 2026 PAPERS", tilt: -3, offX: -22 },
+      { id: "skills", label: "SKILLS", sub: "05 // AGENT SYSTEMS · MEMORY · RL", tilt: -8, offX: 6 },
+      { id: "contact", label: "CONTACT", sub: "06 // EMAIL & LINKEDIN", tilt: 4, offX: 30 },
     ],
   },
 ];
@@ -640,7 +649,7 @@ function build45HalftoneCanvas(w, h) {
   c.height = h;
   const hCtx = c.getContext("2d");
   hCtx.fillStyle = "#08080A";
-  const pitch = 13;
+  const pitch = Math.max(13, Math.round(w * 0.009));
   const step = pitch * Math.SQRT1_2;
   const cx = w * 0.5;
   const cy = h * 0.5;
@@ -655,7 +664,13 @@ function build45HalftoneCanvas(w, h) {
       const diag = (px / w) * 0.72 + (py / h) * 0.44;
       if (diag > 0.66) {
         const k = Math.min(1, (diag - 0.66) / 0.36);
-        const radius = 0.8 + k * 4.4;
+        const radius = (0.8 + k * 4.4) * Math.max(1, w / 1400);
+        hCtx.beginPath();
+        hCtx.arc(px, py, radius, 0, Math.PI * 2);
+        hCtx.fill();
+      } else if (diag < 0.22) {
+        const k = Math.min(1, (0.22 - diag) / 0.22);
+        const radius = (0.6 + k * 2.1) * Math.max(1, w / 1400);
         hCtx.beginPath();
         hCtx.arc(px, py, radius, 0, Math.PI * 2);
         hCtx.fill();
@@ -663,6 +678,107 @@ function build45HalftoneCanvas(w, h) {
     }
   }
   return c;
+}
+
+function drawStructuredP5BackdropMarks(ctx, sceneId, w, h, t) {
+  ctx.save();
+  const baseFont = Math.max(58, Math.round(w * 0.052));
+  ctx.font = `italic 900 ${baseFont}px Anton, Impact, sans-serif`;
+  ctx.textBaseline = "middle";
+
+  // Angled architectural outline stencil watermark across wide viewports
+  ctx.save();
+  ctx.translate(w * 0.5, h * 0.5);
+  ctx.rotate(-0.28);
+  ctx.lineWidth = Math.max(1.5, w * 0.0012);
+  ctx.strokeStyle = sceneId === "s1" ? "rgba(8, 8, 10, 0.1)" : "rgba(255, 255, 255, 0.075)";
+  ctx.strokeText("AI AGENTS // SYSTEMS // UIUC", -w * 0.34, -h * 0.23);
+  ctx.strokeStyle = sceneId === "s1" ? "rgba(255, 255, 255, 0.14)" : "rgba(255, 230, 0, 0.075)";
+  ctx.strokeText("LIAN ZHANG // 09.16", -w * 0.08, h * 0.32);
+  ctx.restore();
+
+  // Diagonal connecting crosshair axis linking Upper-Left and Lower-Right anchors
+  ctx.save();
+  ctx.setLineDash([10, 14]);
+  ctx.strokeStyle = sceneId === "s1" ? "rgba(8, 8, 10, 0.14)" : "rgba(255, 255, 255, 0.13)";
+  ctx.lineWidth = 2;
+  ctx.beginPath();
+  ctx.moveTo(w * 0.08, h * 0.28);
+  ctx.lineTo(w * 0.9, h * 0.78);
+  ctx.stroke();
+  ctx.setLineDash([]);
+  ctx.restore();
+
+  // Fused P5 diagonal speed-slash ribbons + oversized star emblem behind poster name lockup
+  const markX = sceneId === "s2" ? w * 0.15 : w * 0.845;
+  const markY = sceneId === "s2" ? h * 0.34 : h * 0.73;
+
+  ctx.save();
+  ctx.translate(markX, markY);
+  ctx.rotate(-0.28);
+  const slashLen = Math.max(w * 0.44, 460);
+  ctx.fillStyle = sceneId === "s1" ? "rgba(8, 8, 10, 0.42)" : "rgba(217, 0, 18, 0.32)";
+  ctx.fillRect(-slashLen * 0.58, -h * 0.055, slashLen, h * 0.095);
+  ctx.fillStyle = "rgba(255, 230, 0, 0.42)";
+  ctx.fillRect(-slashLen * 0.52, h * 0.052, slashLen * 0.86, 4);
+  ctx.fillStyle = "rgba(255, 255, 255, 0.38)";
+  ctx.fillRect(-slashLen * 0.46, -h * 0.074, slashLen * 0.8, 3);
+  ctx.restore();
+
+  const starR = Math.min(w, h) * 0.175;
+  drawStarPolygon(ctx, markX, markY, starR, starR * 0.43, 5, -0.22 + t * 0.06);
+  ctx.fillStyle = sceneId === "s1" ? "rgba(8, 8, 10, 0.24)" : "rgba(217, 0, 18, 0.24)";
+  ctx.fill();
+  ctx.strokeStyle = "rgba(255, 255, 255, 0.18)";
+  ctx.lineWidth = 3;
+  ctx.stroke();
+
+  drawStarPolygon(ctx, markX, markY, starR * 0.72, starR * 0.31, 5, -0.22 + t * 0.06);
+  ctx.strokeStyle = "rgba(255, 230, 0, 0.22)";
+  ctx.lineWidth = 2;
+  ctx.stroke();
+
+  // Concentric comic target arcs behind character zone to ground wide monitors
+  const arcX = sceneId === "s2" ? w * 0.78 : w * 0.2;
+  const arcY = sceneId === "s3" ? h * 0.26 : sceneId === "s1" ? h * 0.24 : h * 0.66;
+  const maxR = Math.min(w, h) * 0.48;
+  ctx.setLineDash([16, 12]);
+  ctx.lineDashOffset = -t * 18;
+  ctx.strokeStyle = sceneId === "s1" ? "rgba(255, 255, 255, 0.18)" : "rgba(255, 230, 0, 0.14)";
+  ctx.lineWidth = 2;
+  [0.58, 0.82, 1.0].forEach((scale) => {
+    ctx.beginPath();
+    ctx.arc(arcX, arcY, maxR * scale, 0, Math.PI * 2);
+    ctx.stroke();
+  });
+  ctx.setLineDash([]);
+
+  // Crisp architectural seam accent bars at top & bottom corners + lower-left crosshair in s2
+  ctx.strokeStyle = "rgba(255, 255, 255, 0.24)";
+  ctx.lineWidth = 2;
+  ctx.beginPath();
+  ctx.moveTo(w * 0.02, h * 0.94);
+  ctx.lineTo(w * 0.14, h * 0.94);
+  ctx.lineTo(w * 0.16, h * 0.91);
+  ctx.stroke();
+
+  if (sceneId === "s2") {
+    const lx = w * 0.12;
+    const ly = h * 0.76;
+    ctx.strokeStyle = "rgba(255, 230, 0, 0.22)";
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.arc(lx, ly, Math.min(w, h) * 0.05, 0, Math.PI * 2);
+    ctx.stroke();
+    ctx.strokeStyle = "rgba(255, 255, 255, 0.22)";
+    ctx.beginPath();
+    ctx.moveTo(lx - 26, ly);
+    ctx.lineTo(lx + 26, ly);
+    ctx.moveTo(lx, ly - 26);
+    ctx.lineTo(lx, ly + 26);
+    ctx.stroke();
+  }
+  ctx.restore();
 }
 
 function renderSceneLayer(ctx, sceneId, w, h, t, mx, my, halftone) {
@@ -680,6 +796,7 @@ function renderSceneLayer(ctx, sceneId, w, h, t, mx, my, halftone) {
     ctx.fill();
 
     if (halftone) ctx.drawImage(halftone, 0, 0, w, h);
+    drawStructuredP5BackdropMarks(ctx, sceneId, w, h, t);
 
     ctx.fillStyle = "#08080A";
     ctx.beginPath();
@@ -693,7 +810,7 @@ function renderSceneLayer(ctx, sceneId, w, h, t, mx, my, halftone) {
     if (s1Asset && !openSectionId) {
       ctx.save();
       ctx.globalAlpha = 0.46;
-      const rw = Math.min(w * 0.38, 520);
+      const rw = Math.min(w * 0.39, 920);
       const rh = rw * (s1Asset.featheredCrimson.height / s1Asset.featheredCrimson.width);
       ctx.drawImage(
         s1Asset.featheredCrimson,
@@ -776,10 +893,13 @@ function renderSceneLayer(ctx, sceneId, w, h, t, mx, my, halftone) {
     ctx.restore();
 
     if (halftone) ctx.drawImage(halftone, 0, 0, w, h);
+    drawStructuredP5BackdropMarks(ctx, sceneId, w, h, t);
 
+    const starScale = Math.max(1, w / 1400);
     const stars = [
-      { x: w * 0.08, y: h * 0.32, r: 30, rot: t * 0.2 },
-      { x: w * 0.15, y: h * 0.44, r: 20, rot: -t * 0.25 },
+      { x: w * 0.06, y: h * 0.24, r: 28 * starScale, rot: t * 0.2 },
+      { x: w * 0.11, y: h * 0.32, r: 19 * starScale, rot: -t * 0.25 },
+      { x: w * 0.53, y: h * 0.87, r: 22 * starScale, rot: t * 0.18 },
     ];
     stars.forEach((st) => {
       drawStarPolygon(ctx, st.x, st.y, st.r, st.r * 0.44, 5, st.rot);
@@ -795,9 +915,9 @@ function renderSceneLayer(ctx, sceneId, w, h, t, mx, my, halftone) {
 
     const s2Asset = processedScenes.s2;
     if (s2Asset) {
-      const shW = Math.min(w * 0.55, 740);
+      const shW = Math.min(w * 0.54, 1180);
       const shH = shW * (s2Asset.featheredBlack.height / s2Asset.featheredBlack.width);
-      const sx = w * 0.53 + (mx - 0.5) * 42;
+      const sx = w * 0.54 + (mx - 0.5) * 42;
       const sy = h - shH * 0.96 + (my - 0.5) * 24;
 
       ctx.save();
@@ -834,12 +954,13 @@ function renderSceneLayer(ctx, sceneId, w, h, t, mx, my, halftone) {
     ctx.fill();
 
     if (halftone) ctx.drawImage(halftone, 0, 0, w, h);
+    drawStructuredP5BackdropMarks(ctx, sceneId, w, h, t);
 
     const s3Asset = processedScenes.s3;
     if (s3Asset) {
       ctx.save();
       ctx.globalAlpha = 0.58;
-      const rw = Math.min(w * 0.54, 730);
+      const rw = Math.min(w * 0.52, 1120);
       const rh = rw * (s3Asset.featheredCrimson.height / s3Asset.featheredCrimson.width);
       const rx = (openSectionId ? w * 0.62 : w * 0.14) + (mx - 0.5) * -42;
       const ry = h * 0.04 + (my - 0.5) * -26;
@@ -1069,6 +1190,7 @@ function renderMainMenuOnce() {
     .map((item, idx) => {
       const firstChar = item.label.slice(0, 1);
       const restChars = item.label.slice(1);
+      const tag = BLADE_TAGS[item.id] || "";
       return `
       <li class="menu-blade-item">
         <button
@@ -1077,8 +1199,13 @@ function renderMainMenuOnce() {
           data-idx="${idx}"
           style="--i:${idx}; --tilt:${item.tilt}deg; --off-x:${item.offX}px"
         >
-          <span class="ransom-first">${firstChar}</span>
-          <span class="ransom-rest">${restChars}</span>
+          <span class="blade-plate" aria-hidden="true"></span>
+          <span class="blade-idx">0${idx + 1}</span>
+          <span class="blade-word">
+            <span class="ransom-first">${firstChar}</span>
+            <span class="ransom-rest">${restChars}</span>
+          </span>
+          <span class="blade-tag">${tag}</span>
         </button>
       </li>
     `;
@@ -1170,8 +1297,8 @@ function alignCursorShard(idx) {
   const bRect = btn.getBoundingClientRect();
   const cx = bRect.left - stRect.left + bRect.width / 2;
   const cy = bRect.top - stRect.top + bRect.height / 2;
-  const w = Math.max(248, btn.offsetWidth + 56);
-  const h = Math.max(64, btn.offsetHeight + 20);
+  const w = Math.max(300, btn.offsetWidth + 34);
+  const h = Math.max(70, btn.offsetHeight + 18);
 
   shard.style.width = `${w}px`;
   shard.style.height = `${h}px`;
