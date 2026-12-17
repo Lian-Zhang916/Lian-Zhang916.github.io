@@ -875,3 +875,10 @@ body.submenu-open .submenu-stage {
   .submenu-stage { left: 14px; width: calc(100vw - 28px); }
   .p5-mission-grid, .skills-shard-grid, .calling-card-grid { grid-template-columns: 1fr; }
 }
+
+/* Research experience list inside the PROFILE panel */
+.exp-shard { gap: 10px; }
+.exp-row { display: flex; flex-direction: column; gap: 2px; }
+.exp-row + .exp-row { border-top: 1px dashed rgba(255, 255, 255, 0.28); padding-top: 8px; }
+.exp-org { font-size: 16px; font-weight: 700; }
+.exp-meta { font-size: 13px; opacity: 0.9; }

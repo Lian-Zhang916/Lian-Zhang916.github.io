@@ -24,6 +24,26 @@ const P5_SITE_DATA = {
     expected: "Expected 2029",
     gpa: "GPA 4.0 / 4.0",
   },
+  experience: [
+    {
+      org: "Carnegie Mellon University",
+      role: "Research Assistant (Remote)",
+      time: "2026.11 – Present",
+      note: "Prof. Andrea Zanette's group",
+    },
+    {
+      org: "ULab, University of Illinois Urbana-Champaign",
+      role: "Research Assistant",
+      time: "2026.04 – Present",
+      note: "",
+    },
+    {
+      org: "Shanghai AI Laboratory",
+      role: "Research Assistant",
+      time: "2025.10 – 2026.09",
+      note: "",
+    },
+  ],
   researchItems: [
     {
       id: "res-latticemind",
@@ -90,7 +110,7 @@ const P5_SITE_DATA = {
       id: "res-cmu",
       code: "CMU (Remote)",
       status: "Proposal stage",
-      org: "Carnegie Mellon University · Prof. Andrea Zanette's group · Research Collaborator (Remote) · 2026.11 – Present",
+      org: "Carnegie Mellon University · Prof. Andrea Zanette's group · Research Assistant (Remote) · 2026.11 – Present",
       title: "Task-Aware Capability Monitoring for Continually Evolving Agents",
       summary:
         "How to catch, early on, when an agent that keeps learning new skills gets worse at what it could already do.",
@@ -1262,6 +1282,21 @@ function renderProfileSection(container) {
           ↗ LINKEDIN
         </a>
       </div>
+    </div>
+
+    <div class="edu-shard exp-shard">
+      <div style="font-family:var(--font-mono);font-size:11px;font-weight:800;color:var(--p5-yellow);">
+        RESEARCH EXPERIENCE
+      </div>
+      ${P5_SITE_DATA.experience
+        .map(
+          (x) => `
+        <div class="exp-row">
+          <div class="exp-org">${x.org}</div>
+          <div class="exp-meta">${x.role} · ${x.time}${x.note ? ` · ${x.note}` : ""}</div>
+        </div>`
+        )
+        .join("")}
     </div>
 
     <div class="edu-shard">
