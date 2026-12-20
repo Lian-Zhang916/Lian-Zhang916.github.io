@@ -11,6 +11,11 @@ const P5_SITE_DATA = {
   illinoisEmail: "cz106@illinois.edu",
   gmail: "yukiliannnn@gmail.com",
   linkedinUrl: "https://www.linkedin.com/in/lian-zhang-1b2bb4380/",
+  cv: {
+    url: "Lian_Zhang_CV.pdf",
+    preview: "assets/cv_preview.png",
+    updated: "2026.12",
+  },
   researchInterests: [
     "Agentic RL",
     "Coding Agents",
@@ -84,18 +89,6 @@ const P5_SITE_DATA = {
       ],
     },
     {
-      id: "res-vision",
-      code: "ULab, UIUC",
-      status: "Manuscript in preparation",
-      org: "ULab, UIUC · Research Assistant · 2026.04 – Present",
-      title:
-        "How Much Vision Does Multimodal Reasoning Need? Vision-Stripping for Multimodal Benchmarks",
-      summary:
-        "Many multimodal benchmarks attach an image to every question. We ask how many of those questions actually need it.",
-      bullets: [],
-      links: [],
-    },
-    {
       id: "res-protocol",
       code: "ULab, UIUC · Ongoing",
       status: "Target: ICML 2027",
@@ -136,41 +129,6 @@ const P5_SITE_DATA = {
       title: "Coding Decision Gym: Small Decision Models as Advisors for Coding Agents",
       summary:
         "When a coding agent is unsure while fixing a bug, can a small model that only answers multiple-choice questions help?",
-      bullets: [],
-      links: [],
-    },
-    {
-      id: "res-offline-rsi",
-      code: "Ongoing",
-      status: "Target: ICML 2027",
-      org: "Ongoing · Collaborative project; responsible for the function-library and Reviewer redesign and the ten-task experiment · Target: ICML 2027 · 2026.07 – Present",
-      title: "Offline RSI for Agent Manipulation",
-      summary:
-        "Coding agents write robot control programs from recorded demonstrations alone, then save useful code and lessons in a shared library. Can later agents use that library to write better programs?",
-      bullets: [],
-      links: [],
-    },
-  ],
-  projectItems: [
-    {
-      id: "prj-fs-teams",
-      code: "Ongoing (prototype stage)",
-      status: "2026.12 – Present",
-      org: "Ongoing (prototype stage) · 2026.12 – Present",
-      title: "Restructuring Coding Agent Teams Mid-Task with a File-System Organization",
-      summary:
-        "A team of coding agents is laid out as a folder tree. When the user changes the request midway, can moving a folder put a better-suited agent in charge without starting over?",
-      bullets: [],
-      links: [],
-    },
-    {
-      id: "prj-webshop",
-      code: "Personal project",
-      status: "2026.11",
-      org: "Personal project · 2026.11",
-      title: "Agentic RL on WebShop",
-      summary:
-        "Trained Qwen2.5-1.5B-Instruct on WebShop with the public StraTA code, raising success on 500 test tasks from 0.6% to 61.0% over 150 steps; also ran a GRPO baseline.",
       bullets: [],
       links: [],
     },
@@ -246,8 +204,8 @@ const P5_SITE_DATA = {
 
 const BLADE_TAGS = {
   profile: "UIUC · B.S.",
-  research: "08 WORKS",
-  projects: "02 BUILDS",
+  cv: "1 PAGE · PDF",
+  research: "06 WORKS",
   publications: "02 EMNLP",
   skills: "04 STACKS",
   contact: "DIRECT",
@@ -263,8 +221,8 @@ const SCENES = [
     flipEye: false,
     curve: [
       { id: "profile", label: "PROFILE", sub: "01 // SYSTEMS ENGINEERING @ UIUC", tilt: -12, offX: 52 },
-      { id: "research", label: "RESEARCH", sub: "02 // SHANGHAI AI LAB · UIUC · CMU", tilt: -5, offX: 20 },
-      { id: "projects", label: "PROJECTS", sub: "03 // AGENT TEAMS & WEBSHOP RL", tilt: -10, offX: -8 },
+      { id: "cv", label: "CV", sub: "02 // ONE-PAGE CV · PDF", tilt: -5, offX: 20 },
+      { id: "research", label: "RESEARCH", sub: "03 // SHANGHAI AI LAB · UIUC · CMU", tilt: -10, offX: -8 },
       { id: "publications", label: "PUBLICATIONS", sub: "04 // EMNLP 2026 PAPERS", tilt: -3, offX: -28 },
       { id: "skills", label: "SKILLS", sub: "05 // AGENT SYSTEMS · MEMORY · RL", tilt: -8, offX: -4 },
       { id: "contact", label: "CONTACT", sub: "06 // EMAIL & LINKEDIN", tilt: 4, offX: 32 },
@@ -279,8 +237,8 @@ const SCENES = [
     flipEye: false,
     curve: [
       { id: "profile", label: "PROFILE", sub: "01 // SYSTEMS ENGINEERING @ UIUC", tilt: -13, offX: 62 },
-      { id: "research", label: "RESEARCH", sub: "02 // SHANGHAI AI LAB · UIUC · CMU", tilt: -7, offX: 36 },
-      { id: "projects", label: "PROJECTS", sub: "03 // AGENT TEAMS & WEBSHOP RL", tilt: -10, offX: 10 },
+      { id: "cv", label: "CV", sub: "02 // ONE-PAGE CV · PDF", tilt: -7, offX: 36 },
+      { id: "research", label: "RESEARCH", sub: "03 // SHANGHAI AI LAB · UIUC · CMU", tilt: -10, offX: 10 },
       { id: "publications", label: "PUBLICATIONS", sub: "04 // EMNLP 2026 PAPERS", tilt: -4, offX: -16 },
       { id: "skills", label: "SKILLS", sub: "05 // AGENT SYSTEMS · MEMORY · RL", tilt: -8, offX: -36 },
       { id: "contact", label: "CONTACT", sub: "06 // EMAIL & LINKEDIN", tilt: 3, offX: -14 },
@@ -295,8 +253,8 @@ const SCENES = [
     flipEye: true,
     curve: [
       { id: "profile", label: "PROFILE", sub: "01 // SYSTEMS ENGINEERING @ UIUC", tilt: -12, offX: 44 },
-      { id: "research", label: "RESEARCH", sub: "02 // SHANGHAI AI LAB · UIUC · CMU", tilt: -6, offX: 12 },
-      { id: "projects", label: "PROJECTS", sub: "03 // AGENT TEAMS & WEBSHOP RL", tilt: -11, offX: 28 },
+      { id: "cv", label: "CV", sub: "02 // ONE-PAGE CV · PDF", tilt: -6, offX: 12 },
+      { id: "research", label: "RESEARCH", sub: "03 // SHANGHAI AI LAB · UIUC · CMU", tilt: -11, offX: 28 },
       { id: "publications", label: "PUBLICATIONS", sub: "04 // EMNLP 2026 PAPERS", tilt: -3, offX: -22 },
       { id: "skills", label: "SKILLS", sub: "05 // AGENT SYSTEMS · MEMORY · RL", tilt: -8, offX: 6 },
       { id: "contact", label: "CONTACT", sub: "06 // EMAIL & LINKEDIN", tilt: 4, offX: 30 },
@@ -314,10 +272,10 @@ let sceneMix = 1;
 let transitionDir = 1;
 let activeSlotKey = "A";
 
-let activeIndex = 1; // Default highlight: RESEARCH
+let activeIndex = 2; // Default highlight: RESEARCH (CV sits at index 1)
 let openSectionId = null;
 let selectedResearchId = P5_SITE_DATA.researchItems[0].id;
-let selectedProjectId = P5_SITE_DATA.projectItems[0].id;
+let selectedProjectId = null; // PROJECTS section removed 2026-12-17
 
 const processedScenes = {};
 const audioState = { sfx: false };
@@ -1375,10 +1333,10 @@ function renderSubMenuBody(sectionId) {
   const body = document.getElementById("subMenuBody");
   if (sectionId === "profile") {
     renderProfileSection(body);
+  } else if (sectionId === "cv") {
+    renderCvSection(body);
   } else if (sectionId === "research") {
     renderSelectableEntries(body, P5_SITE_DATA.researchItems, "research");
-  } else if (sectionId === "projects") {
-    renderSelectableEntries(body, P5_SITE_DATA.projectItems, "projects");
   } else if (sectionId === "publications") {
     renderPublicationsSection(body);
   } else if (sectionId === "skills") {
@@ -1411,6 +1369,22 @@ function renderProfileSection(container) {
       </div>
     </div>
 
+    <div class="edu-shard cv-profile-card">
+      <button id="profileCvThumb" type="button" class="cv-thumb-btn" aria-label="Open the CV window">
+        <img src="${P5_SITE_DATA.cv.preview}" alt="Preview of Lian Zhang's one-page CV" loading="lazy" />
+      </button>
+      <div class="cv-profile-text">
+        <div style="font-family:var(--font-mono);font-size:11px;font-weight:800;color:var(--p5-yellow);">
+          CV // ONE PAGE · UPDATED ${P5_SITE_DATA.cv.updated}
+        </div>
+        <div style="font-size:17px;font-weight:800;">Curriculum Vitae</div>
+        <div class="p5-action-row">
+          <button id="profileCvOpenBtn" type="button" class="p5-action-btn secondary">▶ VIEW CV</button>
+          <a class="p5-action-btn primary" href="${P5_SITE_DATA.cv.url}" download>↓ PDF</a>
+        </div>
+      </div>
+    </div>
+
     <div class="edu-shard exp-shard">
       <div style="font-family:var(--font-mono);font-size:11px;font-weight:800;color:var(--p5-yellow);">
         RESEARCH EXPERIENCE
@@ -1435,6 +1409,34 @@ function renderProfileSection(container) {
         ${edu.degree} · ${edu.expected} · <strong>${edu.gpa}</strong>
       </div>
     </div>
+  `;
+
+  const openCv = () => {
+    const ci = getActiveCurve().findIndex((m) => m.id === "cv");
+    if (ci >= 0) setActiveBlade(ci, false);
+    openSubMenu("cv", true);
+  };
+  document.getElementById("profileCvThumb").addEventListener("click", openCv);
+  document.getElementById("profileCvOpenBtn").addEventListener("click", openCv);
+}
+
+function renderCvSection(container) {
+  const cv = P5_SITE_DATA.cv;
+  container.innerHTML = `
+    <div class="p5-dossier-shard">
+      <div class="dossier-head-row">
+        <span>CURRICULUM VITAE // ${P5_SITE_DATA.name}</span>
+        <span>ONE PAGE · UPDATED ${cv.updated}</span>
+      </div>
+      <div class="p5-action-row">
+        <a class="p5-action-btn primary" href="${cv.url}" download>↓ DOWNLOAD PDF</a>
+        <a class="p5-action-btn secondary" href="${cv.url}" target="_blank" rel="noopener">↗ OPEN IN NEW TAB</a>
+      </div>
+    </div>
+
+    <a class="cv-sheet-frame" href="${cv.url}" target="_blank" rel="noopener" aria-label="Open the CV PDF in a new tab">
+      <img src="${cv.preview}" alt="Lian Zhang's one-page CV" />
+    </a>
   `;
 }
 

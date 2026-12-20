@@ -1039,6 +1039,37 @@ body.submenu-open .submenu-stage {
 .p5-action-btn.primary { background: var(--p5-red); color: var(--p5-white); box-shadow: 4px 4px 0 var(--p5-black); }
 .p5-action-btn.secondary { background: var(--p5-yellow); color: var(--p5-black); box-shadow: 4px 4px 0 var(--p5-black); }
 
+/* CV window: the one-page sheet on a black-and-yellow offset frame */
+.cv-sheet-frame {
+  display: block;
+  flex-shrink: 0;
+  background: var(--p5-white);
+  border: 4px solid var(--p5-black);
+  box-shadow: 8px 8px 0 var(--p5-black), 14px 14px 0 var(--p5-yellow);
+  margin: 0 18px 18px 0;
+  transform: rotate(-0.6deg);
+  transition: transform 0.18s ease;
+}
+.cv-sheet-frame:hover { transform: rotate(0deg) scale(1.01); }
+.cv-sheet-frame img { display: block; width: 100%; height: auto; }
+
+/* CV card inside PROFILE */
+.edu-shard.cv-profile-card { flex-direction: row; align-items: center; gap: 22px; }
+.cv-profile-text { display: flex; flex-direction: column; gap: 8px; }
+.cv-thumb-btn {
+  flex-shrink: 0;
+  width: 92px;
+  padding: 0;
+  background: var(--p5-white);
+  border: 3px solid var(--p5-white);
+  box-shadow: 5px 5px 0 var(--p5-red);
+  transform: rotate(-4deg);
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+.cv-thumb-btn:hover { transform: rotate(0deg) scale(1.05); }
+.cv-thumb-btn img { display: block; width: 100%; height: auto; }
+
 /* Skills, Publications & Education Cards */
 .skills-shard-grid {
   display: grid;
